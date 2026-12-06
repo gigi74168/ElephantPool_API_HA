@@ -4,7 +4,7 @@
 
 Cette intégration personnalisée ajoute un agent **Assist** et une entité **AI Task**. Une même configuration utilise une clé API ElephantPool et un modèle choisi dans la liste renvoyée par le fournisseur. Les deux entités utilisent le modèle sélectionné.
 
-**État du projet.** Cette version de développement cible Home Assistant **2026.12.0**. L’accès à la référence ElephantPool est bloqué dans l’environnement de développement. Le client suppose une API compatible OpenAI à `https://api.elephantpool.ai/v1`, avec `GET /models` et `POST /chat/completions`. L’adresse et le contrat doivent être confirmés avant publication. [Documentation API ElephantPool](https://elephantpool.ai/kb/call-the-api)
+L’intégration cible Home Assistant **2026.12.0**. Elle utilise la passerelle ElephantPool à `https://app.elephantpool.ai/api/gateway/v1` pour lister les modèles et générer les réponses. [Documentation API ElephantPool](https://elephantpool.ai/kb/call-the-api)
 
 ## Installation via HACS
 
