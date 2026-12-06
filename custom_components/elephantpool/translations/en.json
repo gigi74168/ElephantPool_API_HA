@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect ElephantPool",
+        "data": {"api_key": "API key"}
+      },
+      "reconfigure": {
+        "title": "Reconfigure ElephantPool",
+        "description": "Leave the API key blank to keep the current key.",
+        "data": {"api_key": "API key"}
+      },
+      "model": {
+        "title": "Choose a model",
+        "data": {"model": "Model", "control_home_assistant": "Control Home Assistant"},
+        "data_description": {"control_home_assistant": "Allow Assist to use exposed Home Assistant entities. Select a model that supports tool calling."}
+      }
+    },
+    "error": {
+      "invalid_auth": "The API key is missing or was rejected.",
+      "cannot_connect": "Could not connect to ElephantPool.",
+      "no_models": "ElephantPool returned no models for this key.",
+      "invalid_model": "Choose an available model."
+    },
+    "abort": {"reconfigure_successful": "ElephantPool was updated."}
+  }
+}

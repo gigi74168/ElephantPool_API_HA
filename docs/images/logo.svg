@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">ElephantPool</title>
+  <rect x="4" y="4" width="248" height="248" rx="62" fill="#192B52"/>
+  <path fill="#79A9FC" d="M91 72C82 57 70 50 57 55c-16 6-24 23-22 44 2 22 13 40 29 44 13 3 24-3 32-16Zm74 0c9-15 21-22 34-17 16 6 24 23 22 44-2 22-13 40-29 44-13 3-24-3-32-16Z"/>
+  <path fill="#E9F2FF" d="M128 51c-29 0-51 20-51 49 0 25 15 42 39 47v18c0 20 13 32 31 32 19 0 32-12 32-30a10 10 0 0 0-20 0c0 7-5 11-11 11-7 0-12-5-12-13v-18c25-4 43-21 43-47 0-29-22-49-51-49Z"/>
+  <circle cx="106" cy="106" r="5.5" fill="#192B52"/>
+  <circle cx="150" cy="106" r="5.5" fill="#192B52"/>
+  <path d="M53 210c12 0 12-6 25-6s13 6 25 6 13-6 25-6 13 6 25 6 13-6 25-6 13 6 25 6" fill="none" stroke="#52E3D0" stroke-width="8" stroke-linecap="round"/>
+</svg>
