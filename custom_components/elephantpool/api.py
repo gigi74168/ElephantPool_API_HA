@@ -4,8 +4,7 @@ from typing import Any
 
 from aiohttp import ClientError, ClientSession, ClientTimeout
 
-# Provisional until the provider's API reference can be verified.
-API_BASE = "https://api.elephantpool.ai/v1"
+API_BASE = "https://app.elephantpool.ai/api/gateway/v1"
 
 
 class ApiError(Exception):
